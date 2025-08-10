@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mood-Based Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Select Your Mood 🎧</h1>
+    <div class="mood-buttons">
+      <button onclick="setMood('happy')">😊 Happy</button>
+      <button onclick="setMood('sad')">😢 Sad</button>
+      <button onclick="setMood('energetic')">💪 Energetic</button>
+      <button onclick="setMood('chill')">😌 Chill</button>
+    </div>
+
+    <div class="player" id="player">
+      <h2 id="moodTitle"></h2>
+      <img id="cover" src="" alt="Cover" />
+      <h3 id="songTitle">Select a mood to start</h3>
+      <audio id="audio" src=""></audio>
+      <div class="controls">
+        <button onclick="prevSong()">⏮️</button>
+        <button onclick="togglePlay()">⏯️</button>
+        <button onclick="nextSong()">⏭️</button>
+      </div>
+      <div class="progress-container" onclick="setProgress(event)">
+        <div class="progress" id="progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

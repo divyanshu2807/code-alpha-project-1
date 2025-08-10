@@ -1,0 +1,73 @@
+body {
+    background: url('musical\ background.avif') no-repeat center center fixed;
+    background-size: cover;
+    /* existing styles */
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  
+  .container {
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+  }
+  
+  .mood-buttons button {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background: #282828;
+    color: white;
+    transition: 0.3s;
+  }
+  
+  .mood-buttons button:hover {
+    background: #1db954;
+  }
+  
+  .player {
+    margin-top: 30px;
+    display: none;
+  }
+  
+  .player img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+
+  }
+  
+  .controls button {
+    font-size: 2rem;
+    margin: 15px;
+    background: none;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .progress-container {
+    width: 100%;
+    background: #444;
+    height: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .progress {
+    height: 100%;
+    width: 0%;
+    background: #1db954;
+    border-radius: 5px;
+  }
+  
